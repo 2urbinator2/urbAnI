@@ -1,0 +1,55 @@
+{
+  "expo": {
+    "name": "Urbani",
+    "slug": "urbani",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/urbani-icon.png",
+    "scheme": "urbani",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.deinname.urbani"
+    },
+    "android": {
+      "largeHeap": true,
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/images/urbani-icon.png",
+        "monochromeImage": "./assets/images/urbani-icon.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "package": "com.anonymous.swissarmyknife"
+    },
+    "web": {
+      "output": "static",
+      "favicon": "./assets/images/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/urbani-icon.png",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#ffffff",
+          "dark": {
+            "backgroundColor": "#000000"
+          }
+        }
+      ],
+      "expo-font",
+      "expo-image",
+      "expo-status-bar",
+      "expo-web-browser",
+      "llama.rn",
+      "expo-asset"
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    }
+  }
+}
